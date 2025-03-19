@@ -1,0 +1,69 @@
+09:50:22 **** Incremental Build of configuration Debug for project client ****
+make all 
+Building file: ../client.cpp
+Invoking: GCC C++ Compiler
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -std=c++17 -MMD -MP -MF"client.d" -MT"client.o" -o "client.o" "../client.cpp"
+Finished building: ../client.cpp
+ 
+Building target: client
+Invoking: MacOS X C++ Linker
+g++  -o "client"  ./client.o   
+Finished building target: client
+ 
+09:51:01 **** Incremental Build of configuration Debug for project client ****
+make all 
+make: Nothing to be done for `all'.
+09:59:40 **** Incremental Build of configuration Debug for project client ****
+make all 
+Building file: ../client.cpp
+Invoking: GCC C++ Compiler
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -std=c++17 -MMD -MP -MF"client.d" -MT"client.o" -o "client.o" "../client.cpp"
+Finished building: ../client.cpp
+ 
+Building target: client
+Invoking: MacOS X C++ Linker
+g++  -o "client"  ./client.o   
+Finished building target: client
+ 
+10:00:41 **** Incremental Build of configuration Debug for project client ****
+make all 
+Building file: ../client.cpp
+Invoking: GCC C++ Compiler
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -std=c++17 -MMD -MP -MF"client.d" -MT"client.o" -o "client.o" "../client.cpp"
+Finished building: ../client.cpp
+ 
+Building target: client
+Invoking: MacOS X C++ Linker
+g++  -o "client"  ./client.o   
+Finished building target: client
+ 
+10:01:27 **** Incremental Build of configuration Debug for project client ****
+make all 
+Building file: ../client.cpp
+Invoking: GCC C++ Compiler
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -std=c++17 -MMD -MP -MF"client.d" -MT"client.o" -o "client.o" "../client.cpp"
+Finished building: ../client.cpp
+ 
+Building target: client
+Invoking: MacOS X C++ Linker
+g++  -o "client"  ./client.o   
+Finished building target: client
+ 
+10:23:08 **** Incremental Build of configuration Debug for project client ****
+make all 
+Building file: ../client.cpp
+Invoking: GCC C++ Compiler
+g++ -O0 -g3 -Wall -c -fmessage-length=0 -std=c++17 -MMD -MP -MF"client.d" -MT"client.o" -o "client.o" "../client.cpp"
+Finished building: ../client.cpp
+ 
+Building target: client
+Invoking: MacOS X C++ Linker
+g++  -o "client"  ./client.o   
+Finished building target: client
+ 
+11:10:14 **** Incremental Build of configuration Debug for project client ****
+make all 
+make: Nothing to be done for `all'.
+14:37:14 **** Incremental Build of configuration Debug for project client ****
+make all 
+make: Nothing to be done for `all'.

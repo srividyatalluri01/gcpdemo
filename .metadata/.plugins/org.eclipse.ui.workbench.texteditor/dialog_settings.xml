@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog">
+		<item key="selection" value="mongo"/>
+		<item key="wrap" value="true"/>
+		<item key="casesensitive" value="false"/>
+		<item key="wholeword" value="false"/>
+		<item key="incremental" value="false"/>
+		<item key="isRegEx" value="false"/>
+		<list key="findhistory">
+			<item value="mongo"/>
+			<item value="spring-boot-starter-parent"/>
+			<item value="org.springframework.boot"/>
+			<item value="“"/>
+			<item value="”"/>
+			<item value="public class FunVal extends Value {"/>
+			<item value="public class BoolVal extends Value {"/>
+			<item value="sentLines"/>
+			<item value="sizes do not match!"/>
+			<item value="start"/>
+			<item value="setsockopt"/>
+			<item value="TIMEOUT_MS"/>
+			<item value="finalfileLineSizes"/>
+			<item value="#include &lt;iostream&gt;"/>
+			<item value="readFile"/>
+		</list>
+		<list key="replacehistory">
+			<item value="&quot;"/>
+		</list>
+	</section>
+	<section name="org.eclipse.ui.texteditor.FindReplaceDialog_dialogBounds">
+		<item key="DIALOG_X_ORIGIN" value="953"/>
+		<item key="DIALOG_Y_ORIGIN" value="123"/>
+		<item key="DIALOG_WIDTH" value="336"/>
+		<item key="DIALOG_HEIGHT" value="402"/>
+		<item key="DIALOG_FONT_NAME" value="1|.AppleSystemUIFont|11.0|0|COCOA|1|.AppleSystemUIFont"/>
+	</section>
+</section>
