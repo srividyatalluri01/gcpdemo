@@ -18,7 +18,7 @@ public class MongoClientAtlas {
 	static MongoClient mongoClientCon;
 
 	public String addMessage(String message) {
-		String uri = "";
+		String uri = """;
 		MongoClient mongoClient = MongoClients.create(uri);
 
 		MongoDatabase database = mongoClient.getDatabase("");
@@ -37,7 +37,7 @@ public class MongoClientAtlas {
 		String uri = "";
 		MongoClient mongoClient = MongoClients.create(uri);
 
-		MongoDatabase database = mongoClient.getDatabase("]");
+		MongoDatabase database = mongoClient.getDatabase("");
 		MongoCollection<Document> collection = database.getCollection("");
 
 		List<Document> documents = new ArrayList<>();
