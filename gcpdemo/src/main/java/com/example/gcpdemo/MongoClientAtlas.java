@@ -18,11 +18,11 @@ public class MongoClientAtlas {
 	static MongoClient mongoClientCon;
 
 	public String addMessage(String message) {
-		String uri = "mongodb+srv://srividyatalluri01:YtLwcdJTMoAusfGd@cluster1.wdkdh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster1";
+		String uri = "";
 		MongoClient mongoClient = MongoClients.create(uri);
 
-		MongoDatabase database = mongoClient.getDatabase("sample_mflix");
-		MongoCollection<Document> collection = database.getCollection("pubsubmessages");
+		MongoDatabase database = mongoClient.getDatabase("");
+		MongoCollection<Document> collection = database.getCollection("");
 		Document userDocument = Document.parse(message);
 
 		// Insert the document into the collection
@@ -34,11 +34,11 @@ public class MongoClientAtlas {
 	}
 
 	public List<Document> getAllDocuments() {
-		String uri = "mongodb+srv://srividyatalluri01:YtLwcdJTMoAusfGd@cluster1.wdkdh.mongodb.net/?retryWrites=true&w=majority&appName=Cluster1";
+		String uri = "";
 		MongoClient mongoClient = MongoClients.create(uri);
 
-		MongoDatabase database = mongoClient.getDatabase("sample_mflix");
-		MongoCollection<Document> collection = database.getCollection("pubsubmessages");
+		MongoDatabase database = mongoClient.getDatabase("]");
+		MongoCollection<Document> collection = database.getCollection("");
 
 		List<Document> documents = new ArrayList<>();
 
