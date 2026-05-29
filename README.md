@@ -2,7 +2,7 @@
 
 This project demonstrates a cloud-based application built using **Google Cloud Platform (GCP)** services with a focus on event-driven architecture, messaging, and data persistence.
 
-It showcases how modern backend systems can integrate **Spring Boot APIs, Pub/Sub messaging, and MongoDB ** for scalable and decoupled microservice-style communication.
+It showcases how modern backend systems can integrate with Spring Boot APIs, Pub/Sub messaging, and MongoDB for scalable and decoupled microservice-style communication.
 
 ---
 
@@ -10,7 +10,7 @@ It showcases how modern backend systems can integrate **Spring Boot APIs, Pub/Su
 
 - Spring Boot REST APIs
 - Google Cloud Pub/Sub integration
-- MongoDB Atlas for data storage
+- MongoDB for data storage
 - Publisher–Subscriber messaging model
 - Multiple subscribers for message processing
 - API endpoint to fetch stored messages
@@ -23,7 +23,7 @@ It showcases how modern backend systems can integrate **Spring Boot APIs, Pub/Su
 - Java 17+
 - Spring Boot
 - Google Cloud Platform (Pub/Sub)
-- MongoDB Atlas
+- MongoDB
 - Maven
 - Postman
 
@@ -116,15 +116,6 @@ curl -X POST http://localhost:8080/api/publish \
 - Docker & Kubernetes deployment
 - Centralized logging (Stackdriver / ELK)
 
----
 
-## 👩‍💻 Author
 
-Srividya Talluri  
-GCP | Spring Boot | Backend Developer
 
----
-
-## 📄 License
-
-This project is open-source under the MIT License.
