@@ -18,25 +18,6 @@ It showcases how modern backend systems can integrate **Spring Boot APIs, Pub/Su
 
 ---
 
-## 🏗️ Architecture
-
-Client (Postman / UI)
-        |
-        v
-Spring Boot REST API
-        |
-        v
-Google Cloud Pub/Sub Topic
-        |
-   -------------------
-   |                 |
-Subscriber 1     Subscriber 2
-   |                 |
-   v                 v
-MongoDB    Message Logger / Processor
-
----
-
 ## ⚙️ Tech Stack
 
 - Java 17+
